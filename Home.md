@@ -2,6 +2,7 @@
 
 
 ## Copilot instructions
+* https://copilot-instructions.md/
 * https://code.visualstudio.com/docs/copilot/customization/custom-instructions
 * https://github.com/github/awesome-copilot
 * https://github.com/codemillmatt/awesome-copilot-example
